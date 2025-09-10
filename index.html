@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Destino Monte - Turismo en San Miguel del Monte</title>
+  <style>
+    body { margin:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color:#f0f4f8; color:#333; }
+    header { background: linear-gradient(90deg, #0066cc, #00bfff); color:white; padding:40px 20px; text-align:center; }
+    header h1 { font-size:3em; margin:0; }
+    header p { font-size:1.2em; margin-top:10px; }
+    nav { background-color:#004080; padding:15px 0; text-align:center; position:sticky; top:0; z-index:100; }
+    nav a { color:white; text-decoration:none; margin:0 20px; font-weight:bold; font-size:1.1em; transition:0.3s; }
+    nav a:hover { color:#00bfff; }
+    section { padding:50px 20px; max-width:1000px; margin:auto; }
+    h2 { color:#004080; font-size:2em; text-align:center; margin-bottom:40px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:30px; }
+    .card { background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s; text-align:center; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 12px 20px rgba(0,0,0,0.2); }
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card h3, .card h4 { color:#004080; margin:15px 0 10px 0; }
+    .card p { padding:0 15px 15px 15px; line-height:1.5; }
+    button { background: linear-gradient(90deg, #0066cc, #00bfff); color:white; border:none; padding:12px 25px; border-radius:8px; font-size:1em; cursor:pointer; margin-top:20px; transition:0.3s; }
+    button:hover { background: linear-gradient(90deg, #004080, #0080ff); transform:scale(1.05); }
+    footer { background-color:#00264d; color:white; text-align:center; padding:25px 20px; font-size:0.9em; }
+    a { color:#00bfff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Destino Monte</h1>
+  <p>Descubrí San Miguel del Monte: naturaleza, historia y diversión en un solo lugar</p>
+  <!-- Imagen de introducción más mediana y centrada -->
+  <img src="https://s0.wklcdn.com/image_56/1700354/32782500/21296793Master.jpg" 
+       alt="Laguna de San Miguel del Monte" 
+       style="width:50%; margin-top:20px; border-radius:12px; display:block; margin-left:auto; margin-right:auto;">
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#hoteles">Hoteles</a>
+  <a href="#lugares">Lugares</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Bienvenidos a San Miguel del Monte</h2>
+  <p>San Miguel del Monte es un destino turístico destacado de la provincia de Buenos Aires. Disfrutá de su laguna, su historia y su ambiente tranquilo. Perfecto para relajarte, explorar y vivir experiencias únicas.</p>
+  <!-- Imagen de la laguna más mediana y centrada -->
+  <img src="https://resizer.glanacion.com/resizer/v2/la-laguna-de-monte-es-uno-de-los-atractivos-de-OIWJE4P3C5BJVN6CAZCOXNJ2MQ.jpg?auth=0d5c78806d27ab3d7c7b3706fd99c38dddab463195bbeb2acfe0fa85dd2ee8b9&width=420&height=280&quality=70&smart=true" 
+       alt="Laguna" 
+       style="width:60%; border-radius:12px; display:block; margin:auto;">
+</section>
+
+<section id="hoteles">
+  <h2>Hoteles</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/532040429.jpg?k=a7e08d17c1645c6d48bb9a16d83d987ac4c97ed59d838db421f6c81ec3d5288e&o=&hp=1" alt="Aguas del Monte Hotel Spa">
+      <h3>Aguas del Monte Hotel Spa</h3>
+      <p>Hotel moderno con spa, pileta, gimnasio y vistas a la laguna. Ideal para relajarse y disfrutar de un servicio de primera.</p>
+      <p><strong>Precio por noche:</strong> $198.000</p>
+    </div>
+    <div class="card">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/683613554.jpg?k=93a40f6c594320fdd333b3583f086ed10c870a0445cda12be479b8b2d8f3edf3&o=&hp=1" alt="Margaritas y Soles Petit Hotel">
+      <h3>Margaritas y Soles Petit Hotel</h3>
+      <p>Hotel boutique acogedor, con habitaciones cómodas y ambiente familiar perfecto para una estadía tranquila.</p>
+      <p><strong>Precio por noche:</strong> $91.121</p>
+    </div>
+  </div>
+  <div style="text-align:center;">
+    <button onclick="mostrarAviso()">Hacer reserva acá</button>
+  </div>
+</section>
+
+<section id="lugares">
+  <h2>Puntos turísticos y actividades</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://resizer.glanacion.com/resizer/v2/la-laguna-de-monte-es-uno-de-los-atractivos-de-OIWJE4P3C5BJVN6CAZCOXNJ2MQ.jpg?auth=0d5c78806d27ab3d7c7b3706fd99c38dddab463195bbeb2acfe0fa85dd2ee8b9&width=420&height=280&quality=70&smart=true" alt="Laguna de Monte">
+      <h4>Laguna de San Miguel del Monte</h4>
+      <p>Ideal para pasear en bote, pescar o relajarse frente al agua.</p>
+    </div>
+    <div class="card">
+      <img src="https://monte24noticias.com.ar/wp-content/uploads/2022/03/Museo-Guardia-del-Monte-diario-M24N.jpeg" alt="Museo Guardia del Monte">
+      <h4>Museo Guardia del Monte</h4>
+      <p>Recorrido por la historia local, con piezas de gran valor cultural.</p>
+    </div>
+    <div class="card">
+      <img src="https://monte.gob.ar/comisionpatrimonio/almacenamiento/2024/05/WhatsApp-Image-2023-05-23-at-18.14.06.jpeg" alt="Plaza Alsina">
+      <h4>Plaza Alsina</h4>
+      <p>Centro cultural de Monte, con actividades recreativas y eventos para toda la familia.</p>
+    </div>
+    <div class="card">
+      <img src="https://infocronos.com.ar/uploads/noticias/5//20210319145859_fiesta-de-la-federacion-cronosnoticias.jpg" alt="Cabalgatas">
+      <h4>Cabalgatas</h4>
+      <p>Paseos a caballo por los alrededores y la naturaleza.</p>
+    </div>
+    <div class="card">
+      <img src="https://monte.gob.ar/turismo/wp-content/uploads/2021/10/kay.jpg" alt="Paseos en bote">
+      <h4>Paseos en bote</h4>
+      <p>Paseos en bote y pesca en la laguna.</p>
+    </div>
+    <div class="card">
+      <img src="https://www.tangol.com/Fotos/Destinos/san-miguel-del-monte_203_202102221324330.JPG" alt="Caminatas">
+      <h4>Caminatas</h4>
+      <p>Caminatas y excursiones para disfrutar del aire libre.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p><strong>Teléfono:</strong> 11 5349-8354</p>
+  <p>Seguinos en Instagram: <a href="https://www.instagram.com/destino.ocultook" target="_blank">@destino.ocultook</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Destino Monte - Trabajo práctico escolar</p>
+</footer>
+
+<script>
+  function mostrarAviso() {
+    alert("Esta página no es real, es un trabajo hecho con fines educativos. Los datos de la empresa no existen.");
+  }
+</script>
+
+</body>
+</html>
